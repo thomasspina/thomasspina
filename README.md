@@ -3,7 +3,8 @@
 I'm a Computer Engineering graduate from l'École Polytechnique de Montréal, from Québec &nbsp;<img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/9a885f25-bed6-476e-9fe0-95345891f882" />
 
 - I love low level dev
-- Currently working as a SDE at AWS in Vancouver
+- SDE at AWS in Vancouver
+- Founding engineer at [Gravity](https://learngravity.com/)
 
 ### Contact
 
